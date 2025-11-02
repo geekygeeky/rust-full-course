@@ -35,13 +35,11 @@ fn bmi_calculator(weight: f64, height: f64) -> f64 {
 
 // Expressions and Statements
 // Expression: Anything that returns a value.
-/*
- * let X = {
- *  let a = 50;
- *  let b = 10;
- *  b + a
- * }
- */
+let X = {
+    let a = 50;
+    let b = 10;
+    b + a
+};
 // Statement: Anything that does not return a value.
 // let x = 10;
 // Other examples includes function declaration themselves and conditional statements

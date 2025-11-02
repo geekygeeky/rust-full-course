@@ -1,6 +1,5 @@
 main.exe
 main.pdb
-
-# Added by cargo
+## Added by cargo ##
 
 /target
