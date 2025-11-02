@@ -15,9 +15,9 @@ fn main(){
 
 // Loop keyword
 fn loop_fn(){
-    let mut counter = 8;
+    let mut counter = 7;
 
-    let result = loop{
+    let result = loop{2
 
         counter += 1;
 

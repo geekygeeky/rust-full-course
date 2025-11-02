@@ -29,9 +29,9 @@ struct BankAccount{
     owner: String,
     balance: f64
 }
-
+//impl is a keyword that implements the methods for the BankAccount struct
 impl BankAccount{
-    fn withdraw(&mut self, amount: f64){
+    fn withdraw(&mut self, amount: f64){ // self is a reference to the BankAccount struct
         println!("Withdrawing {} from account owned by {}", amount, self.owner);
         self.balance -= amount;
     }
